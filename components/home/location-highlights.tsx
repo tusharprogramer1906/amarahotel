@@ -90,15 +90,32 @@ export function LocationHighlights() {
           ))}
         </div>
 
-        {/* Internal link to GK1 location guide */}
-        <div className="text-center mt-10 fade-in-up">
-          <Link
-            href="/blog/hotels-in-greater-kailash-1-new-delhi"
-            className="inline-flex items-center gap-2 text-sm text-[#c89347] hover:underline font-medium"
-          >
-            <MapPin className="w-4 h-4" aria-hidden />
-            Hotels in Greater Kailash 1 — Where to Stay &amp; What to Know →
-          </Link>
+        {/* Internal links: banquet + Kalkaji Mandir guide */}
+        <div className="mt-12 pt-10 border-t border-white/10 fade-in-up">
+          <p className="text-center text-xs uppercase tracking-[0.3em] text-[#c89347] mb-6 font-semibold">
+            Nearby Attractions &amp; Landmarks
+          </p>
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4">
+            <Link
+              href="/banquet-hall-gk1"
+              className="inline-flex items-center gap-2 bg-[#c89347]/10 border border-[#c89347]/30 text-[#c89347] text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-[#c89347]/20 transition-colors"
+            >
+              🎉 Banquet Hall GK1 — Packages &amp; Pricing
+            </Link>
+            <Link
+              href="/blog/hotel-near-kalkaji-mandir"
+              className="inline-flex items-center gap-2 bg-white/[0.06] border border-white/15 text-white/70 text-sm font-medium px-5 py-2.5 rounded-full hover:border-[#c89347]/30 hover:text-[#c89347] transition-colors"
+            >
+              🛕 Kalkaji Mandir — Hotel Guide &amp; Transit Info
+            </Link>
+            <Link
+              href="/blog/hotels-in-greater-kailash-1-new-delhi"
+              className="inline-flex items-center gap-2 bg-white/[0.06] border border-white/15 text-white/70 text-sm font-medium px-5 py-2.5 rounded-full hover:border-[#c89347]/30 hover:text-[#c89347] transition-colors"
+            >
+              <MapPin className="w-3.5 h-3.5" aria-hidden />
+              Hotels in Greater Kailash 1 — Where to Stay
+            </Link>
+          </div>
         </div>
 
       </div>

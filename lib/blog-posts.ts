@@ -1,4 +1,4 @@
-﻿export type FAQ = {
+export type FAQ = {
   question: string
   answer: string
 }
@@ -1621,7 +1621,7 @@ Choosing **accommodation near ISKCON Temple Delhi** is ultimately about finding 
     slug: "hotel-near-kalkaji-mandir",
     title: "Hotel Near Kalkaji Mandir",
     date: "Sep 30, 2026",
-    dateModified: "Sep 30, 2026",
+    dateModified: "Nov 25, 2026",
     category: "Location",
     tags: [
       "Kalkaji Mandir",
@@ -1717,6 +1717,38 @@ Choosing **accommodation near ISKCON Temple Delhi** is ultimately about finding 
 
       "For guests whose itinerary includes time near Lotus Temple, our guide to [hotels near Lotus Temple in South Delhi](/blog/hotel-near-lotus-temple-delhi) explains how a GK-1 base serves both Lotus Temple and Kalkaji visits from the same address.",
 
+      `## Getting from Amara Hotel GK1 to Kalkaji Mandir — Transit & Directions
+
+For visitors staying at Amara Hotel in Greater Kailash 1, reaching Kalkaji Mandir is straightforward regardless of how you prefer to travel.
+
+**By Road (Cab or Auto — Recommended for most visitors)**
+
+Kalkaji Mandir is approximately 10–15 minutes from Amara Hotel via the Outer Ring Road. The route is direct and well-signposted: from GK-1, cabs and autos take the main artery toward Nehru Place and continue south toward Kalkaji. During non-peak hours, the journey is typically 10 minutes; allow 15 minutes during morning or evening rush periods. Cab services including Ola and Uber operate reliably in this corridor.
+
+**By Metro (Violet Line)**
+
+The Kailash Colony Metro Station on the Violet Line is approximately a 5-minute walk from Amara Hotel. Take the Violet Line toward Faridabad — Kalkaji Mandir Station is two stops from Kailash Colony. The metro runs from early morning (~6:00 AM) and is particularly useful for devotees planning early darshan, as road traffic in Kalkaji can build up on festival days. The fare is nominal and journey time by metro is typically 10 minutes.
+
+**Nearest Metro Stations to Consider**
+
+- **Kailash Colony** (5 min walk from Amara) — board here on the Violet Line
+- **Nehru Place** (adjacent to Kailash Colony on the same line) — useful for combining temple visits with business in Nehru Place
+- **Kalkaji Mandir** — alight here for direct access to the temple
+
+**On Festival Days (Navratri, Diwali)**
+
+Kalkaji Mandir draws very large crowds during Navratri and other major festivals. On these days, the metro is strongly recommended over road transport — Kalkaji's immediate surroundings become congested, and parking near the temple is limited. Amara Hotel's GK-1 location keeps you outside the congestion zone while remaining well within reach of the temple.
+
+**Parking at Amara Hotel**
+
+For guests arriving by personal vehicle, Amara Hotel provides parking coordination. If you are visiting Kalkaji Mandir from the hotel by car, parking coordination at the hotel allows you to leave your vehicle securely and take a cab or metro for the final stretch on busy days.
+
+**Early Morning Check-in and Temple Visits**
+
+Kalkaji Mandir opens for morning darshan from approximately 4:00 AM. For devotees planning early visits, Amara Hotel accommodates early check-in and early breakfast requests on a personal basis — our boutique service model means these arrangements are handled directly rather than through a front desk queue. Contact us at the time of booking to coordinate your timing. [Book your room at Amara Hotel](https://hotels.eglobe-solutions.com/amarahoteldelhi/booking/hotels/amara-hotel-new-delhi) to confirm early morning arrangements.
+
+---`,
+
       "## Places to Explore Around Kalkaji and Greater Kailash",
 
       "Staying near Kalkaji Mandir puts you in reach of some of South Delhi's most rewarding destinations. Here is a practical overview of what is nearby:",
@@ -1737,7 +1769,7 @@ Choosing **accommodation near ISKCON Temple Delhi** is ultimately about finding 
 
       "## Plan Your Stay Near Kalkaji Mandir",
 
-      "Whether you are visiting Kalkaji Mandir for a morning darshan, exploring South Delhi's temple circuit, or combining a cultural visit with business in Nehru Place, Amara Hotel in Greater Kailash 1 provides the accommodation base you need. A refined boutique experience in one of South Delhi's best-connected neighborhoods — with Kalkaji, Lotus Temple, East of Kailash, and GK1's own markets all within easy reach.\n\n[Book your room at Amara Hotel](https://hotels.eglobe-solutions.com/amarahoteldelhi/booking/hotels/amara-hotel-new-delhi) for direct rates and instant confirmation. For extended stays, group bookings, or specific requests, [contact us](/contact) and our team will be happy to assist.",
+      "[Amara Hotel](/) is a boutique stay in Greater Kailash 1 — the ideal base for visiting Kalkaji Mandir, Lotus Temple, East of Kailash, and the wider South Delhi circuit. Well-connected to Kalkaji, Nehru Place, and all GK1's markets from a single calm address.\\n\\n[Book your room at Amara Hotel](https://hotels.eglobe-solutions.com/amarahoteldelhi/booking/hotels/amara-hotel-new-delhi) for direct rates and instant confirmation. For early check-in arrangements, group bookings, or specific requests, [contact us](/contact) and our team will respond promptly.\\n\\nPlanning a family celebration or puja gathering? Amara Hotel's [banquet hall in GK1](/banquet-hall-gk1) accommodates up to 80–100 guests with in-house catering — ideal for post-darshan family lunches and private celebrations near Kalkaji Mandir.",
     ],
     faq: [
       {

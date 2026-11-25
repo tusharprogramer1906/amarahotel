@@ -1,4 +1,4 @@
-import { BadgeCheck, Zap, PhoneCall } from "lucide-react"
+import { BadgeCheck, Zap, PhoneCall, Coffee, CalendarClock } from "lucide-react"
 
 const BOOKING_URL =
   "https://hotels.eglobe-solutions.com/amarahoteldelhi/booking/hotels/amara-hotel-new-delhi"
@@ -7,17 +7,27 @@ const benefits = [
   {
     icon: BadgeCheck,
     title: "Best Rate Guaranteed",
-    desc: "Book here and pay less than any OTA. Always.",
+    desc: "Book here and pay less than any OTA — MakeMyTrip, Booking.com, or Goibibo. Always.",
+  },
+  {
+    icon: Coffee,
+    title: "Complimentary Breakfast",
+    desc: "Enjoy a complimentary breakfast included with direct bookings — not available via OTAs.",
+  },
+  {
+    icon: CalendarClock,
+    title: "Flexible Check-in",
+    desc: "Early check-in and late check-out available on request — arrange directly with us.",
   },
   {
     icon: Zap,
     title: "Instant Confirmation",
-    desc: "Your booking is confirmed immediately — no waiting.",
+    desc: "Your booking is confirmed immediately — no waiting, no middleman delays.",
   },
   {
     icon: PhoneCall,
     title: "Direct Hotel Contact",
-    desc: "Speak directly to us — no middleman, no hold music.",
+    desc: "Speak directly to our team — no hold music, no call centres, no OTA intermediaries.",
   },
 ]
 
@@ -27,12 +37,12 @@ export function BookDirectBanner() {
       {/* Top eyebrow strip */}
       <div className="bg-[#c89347] text-center py-2 px-4">
         <p className="text-white text-xs font-bold uppercase tracking-[0.25em]">
-          Why book direct — and why it matters for you
+          Book direct — Best rate + complimentary breakfast + flexible check-in. Not available on OTAs.
         </p>
       </div>
 
       <div className="container py-10 md:py-14">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/5 rounded-2xl overflow-hidden">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-px bg-white/5 rounded-2xl overflow-hidden">
           {benefits.map(({ icon: Icon, title, desc }, i) => (
             <div
               key={i}

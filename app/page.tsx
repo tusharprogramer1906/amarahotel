@@ -85,9 +85,9 @@ const CallToAction = dynamic(
 )
 
 export const metadata: Metadata = {
-  title: "Amara Hotel in Greater Kailash (GK1), South Delhi | Boutique Stay",
+  title: "Amara Hotel GK1, South Delhi | Official Site – Best Direct Rates",
   description:
-    "Amara Hotel is a boutique property in Greater Kailash 1 (GK1), South Delhi — near Nehru Place, M Block & metro. Elegant rooms, banquet hall & personalised service. Book direct for best rates.",
+    "Book direct at Amara Hotel in Greater Kailash 1, South Delhi. Enjoy exclusive direct-booking discounts, complimentary breakfast, and flexible check-in. Reserve your boutique stay today.",
   keywords: [
     "Amara Hotel Greater Kailash",
     "Amara Hotel GK1",
@@ -99,11 +99,13 @@ export const metadata: Metadata = {
     "hotel near Nehru Place Delhi",
     "business hotel South Delhi",
     "banquet hall Greater Kailash",
+    "direct booking hotel GK1",
+    "best rate hotel South Delhi",
   ],
   openGraph: {
-    title: "Amara Hotel in Greater Kailash (GK1), South Delhi | Boutique Stay",
+    title: "Amara Hotel GK1, South Delhi | Official Site – Best Direct Rates",
     description:
-      "Boutique hotel in GK1, South Delhi. Near Nehru Place, M Block & metro. Elegant rooms, banquet hall & personalised hospitality. Book direct at Amara Hotel.",
+      "Book direct at Amara Hotel in Greater Kailash 1, South Delhi. Exclusive direct-booking discounts, complimentary breakfast & flexible check-in. Best boutique stay in GK1.",
     url: siteConfig.url,
     images: [
       {
@@ -113,6 +115,13 @@ export const metadata: Metadata = {
         alt: "Deluxe room at Amara Hotel, Greater Kailash 1, South Delhi",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Amara Hotel GK1, South Delhi | Official Site – Best Direct Rates",
+    description:
+      "Book direct at Amara Hotel in Greater Kailash 1, South Delhi. Exclusive discounts, complimentary breakfast & flexible check-in.",
+    images: ["/amara-hotel-bedroom-luxury-room.webp"],
   },
   alternates: {
     canonical: siteConfig.url,
