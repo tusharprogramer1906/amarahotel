@@ -1,4 +1,4 @@
-export type FAQ = {
+﻿export type FAQ = {
   question: string
   answer: string
 }
@@ -1249,7 +1249,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "hotel-near-aiims-delhi",
     title: "Hotel Near AIIMS Delhi – Comfortable Stay for Medical Travelers",
-    date: "Jun 30, 2026",
+    date: "Nov 25, 2026",
     category: "Location",
     tags: ["AIIMS Delhi", "Medical Stay", "South Delhi", "Greater Kailash", "Medical Tourism"],
     image: "/amara-hotel-lounge-corridor-view.webp",
