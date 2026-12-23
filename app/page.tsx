@@ -85,7 +85,7 @@ const CallToAction = dynamic(
 )
 
 export const metadata: Metadata = {
-  title: "Amara Hotel GK1, South Delhi | Official Site – Best Direct Rates",
+  title: "Amara Hotel Greater Kailash GK1, South Delhi | Official Site",
   description:
     "Book direct at Amara Hotel in Greater Kailash 1, South Delhi. Enjoy exclusive direct-booking discounts, complimentary breakfast, and flexible check-in. Reserve your boutique stay today.",
   keywords: [
@@ -103,7 +103,7 @@ export const metadata: Metadata = {
     "best rate hotel South Delhi",
   ],
   openGraph: {
-    title: "Amara Hotel GK1, South Delhi | Official Site – Best Direct Rates",
+    title: "Amara Hotel Greater Kailash GK1, South Delhi | Official Site",
     description:
       "Book direct at Amara Hotel in Greater Kailash 1, South Delhi. Exclusive direct-booking discounts, complimentary breakfast & flexible check-in. Best boutique stay in GK1.",
     url: siteConfig.url,
@@ -118,7 +118,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Amara Hotel GK1, South Delhi | Official Site – Best Direct Rates",
+    title: "Amara Hotel Greater Kailash GK1, South Delhi | Official Site",
     description:
       "Book direct at Amara Hotel in Greater Kailash 1, South Delhi. Exclusive discounts, complimentary breakfast & flexible check-in.",
     images: ["/amara-hotel-bedroom-luxury-room.webp"],

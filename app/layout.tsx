@@ -37,7 +37,6 @@ export const metadata: Metadata = {
     "luxury hotel Delhi",
     "boutique hotel New Delhi",
     "hotel GK-1",
-    "5 star hotel Greater Kailash",
     "hotel near Greater Kailash",
     "Delhi hotel booking",
     "luxury accommodations Delhi",
@@ -122,6 +121,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Hotel",
     name: siteConfig.name,
+    alternateName: ["Amara Hotel", "Amara Hotel GK1", "Amara Hotel New Delhi"],
     image: `${siteConfig.url}/amara-hotel-bedroom-luxury-room.webp`,
     "@id": siteConfig.url,
     url: siteConfig.url,
@@ -155,15 +155,8 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Amara Hotel",
+    alternateName: ["Amara Hotel Greater Kailash", "Amara Hotel GK1"],
     url: siteConfig.url,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${siteConfig.url}/blog?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   }
 
   return (

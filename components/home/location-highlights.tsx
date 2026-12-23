@@ -115,6 +115,13 @@ export function LocationHighlights() {
               <MapPin className="w-3.5 h-3.5" aria-hidden />
               Hotels in Greater Kailash 1 — Where to Stay
             </Link>
+            <Link
+              href="/blog/hotel-near-aiims-delhi"
+              className="inline-flex items-center gap-2 bg-white/[0.06] border border-white/15 text-white/70 text-sm font-medium px-5 py-2.5 rounded-full hover:border-[#c89347]/30 hover:text-[#c89347] transition-colors"
+            >
+              <MapPin className="w-3.5 h-3.5" aria-hidden />
+              Hotel Near AIIMS Delhi — Medical Stay Guide
+            </Link>
           </div>
         </div>
 

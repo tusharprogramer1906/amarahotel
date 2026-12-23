@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /_next/
 
 # Sitemap
 Sitemap: https://amara.heaven-hotels.com/sitemap.xml
