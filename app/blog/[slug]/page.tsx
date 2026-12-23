@@ -87,6 +87,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       images: [post.image],
       type: "article",
       publishedTime: post.date,
+      ...(post.author && { authors: [post.author] }),
     },
     twitter: {
       card: "summary_large_image",
@@ -131,7 +132,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     ...(post.tags && post.tags.length > 0 && { keywords: post.tags.join(", ") }),
     author: {
       "@type": "Organization",
-      name: "Amara Hotel",
+      name: post.author || "Amara Hotel",
       url: siteConfig.url,
     },
     publisher: {
@@ -175,7 +176,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <section className="relative h-[60vh] min-h-[420px] flex items-end">
         <Image
           src={post.image}
-          alt={`Amara Hotel ${post.category ? `— ${post.category}` : ""} — ${post.excerpt.slice(0, 80)}`}
+          alt={post.imageAlt || `Amara Hotel ${post.category ? `— ${post.category}` : ""} — ${post.excerpt.slice(0, 80)}`}
           fill
           className="object-cover"
           sizes="100vw"

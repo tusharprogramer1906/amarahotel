@@ -8,9 +8,11 @@ export type BlogPost = {
   title: string
   date: string
   dateModified?: string
+  author?: string
   category?: string
   tags?: string[]
   image: string
+  imageAlt?: string
   excerpt: string
   content: string[]
   faq?: FAQ[]
@@ -2021,6 +2023,78 @@ When you are ready to take the next step, [contact Amara Hotel](/contact) to dis
         question: "How can I book a stay at Amara Hotel?",
         answer:
           "You can book directly through the official booking page for the best available rates. For specific queries about your stay, group bookings, or special requests, the contact page on the Amara Hotel website connects you directly with the hotel team.",
+      },
+    ],
+  },
+  {
+    slug: "hotel-near-select-citywalk-saket",
+    title: "Hotel Near Select Citywalk Saket",
+    date: "Dec 23, 2026",
+    dateModified: "Dec 23, 2026",
+    author: "Amara Editorial",
+    category: "Location",
+    tags: [
+      "Select Citywalk",
+      "Saket",
+      "South Delhi",
+      "Greater Kailash 1",
+      "Boutique Hotel",
+      "Hotel Near Saket Mall",
+    ],
+    image: "/amara-hotel-bedroom-luxury-room.webp",
+    imageAlt:
+      "Deluxe room interior at Amara Hotel in Greater Kailash 1, a boutique hotel near Select Citywalk Saket in South Delhi",
+    excerpt:
+      "Discover a boutique hotel near Select Citywalk Saket with convenient access to shopping, dining, and South Delhi attractions from Greater Kailash 1.",
+    metaTitle: "Hotel Near Select Citywalk",
+    metaDescription:
+      "Discover a boutique hotel near Select Citywalk Saket with convenient access to shopping and South Delhi attractions.",
+    content: [
+      "If you are planning a shopping break, a family visit, or a business trip to South Delhi, choosing the right **hotel near Select Citywalk** shapes your entire stay. Select Citywalk in Saket is one of the capital's best-known retail and lifestyle hubs, drawing visitors for fashion, dining, cinema, and seasonal events. Because the surrounding belt is busy, many guests prefer pairing convenient access to Saket with a calm residential neighbourhood to return to each evening.\n\nThat is where **Greater Kailash 1 (GK1)** stands out. In the heart of South Delhi, [Amara Hotel](/) offers boutique accommodation for travellers who want smooth road access to Select Citywalk without spending their nights in crowded commercial traffic. Whether you are visiting as a couple, a family on a shopping trip, or a business traveller mixing meetings with leisure, this guide covers what to check before booking a **hotel near Saket mall** and why Amara Hotel is a practical base.",
+
+      "## Looking for a Hotel Near Select Citywalk Saket?\n\nTravellers searching for a **hotel near Select Citywalk** are rarely planning just one quick errand. Saket draws full-day shoppers, families celebrating special occasions, weekend visitors exploring South Delhi, and corporate guests looking for lively dining after work.\n\nWhen comparing accommodation near Select Citywalk, focus on two essentials: easy movement across South Delhi and a genuinely restful room at night. A property right beside heavy mall traffic can mean busy drop-off lanes and street noise after dark. Choosing a calmer **hotel in South Delhi** gives you access to Saket while keeping the rest of your itinerary simple.",
+
+      "## Why Choose Greater Kailash 1 for Your South Delhi Stay?\n\nGreater Kailash 1 is one of South Delhi's established residential pockets, known for tree-lined streets, local cafés, and well-known markets. Instead of revolving around one commercial building, GK1 feels like a complete neighbourhood suited for unhurried stays.\n\n**Key advantages of staying in Greater Kailash 1:**\n\n- **Calmer evenings:** Return from a busy day in Saket to quiet surroundings made for proper rest.\n- **Walkable neighbourhood appeal:** M Block Market in GK1 offers boutiques, cafés, bakeries, and restaurants for casual dinners without needing a cab every time.\n- **Balanced South Delhi positioning:** Pair Saket shopping with business hubs like Nehru Place, cultural sites in Kalkaji, and local dining across nearby pockets.\n- **Straightforward daily travel:** Local roads and app-based cabs make moving around South Delhi practical for leisure, meetings, or family visits.\n\nFor a closer look at the area's character and convenience, explore [why Greater Kailash 1 is a strong base in South Delhi](/blog/why-greater-kailash-1-is-the-perfect-location-to-stay-in-south-delhi).",
+
+      "## Exploring Select Citywalk and the Saket Shopping Experience\n\nSelect Citywalk stands out in South Delhi because it brings retail, food, and entertainment together under one roof:\n\n- **Fashion and lifestyle retail:** International labels, Indian designer stores, beauty counters, and everyday essentials for quick stops or full-day browsing.\n- **Dining for every mood:** Coffee shops, bakeries, casual family spots, and sit-down restaurants make lunch or dinner effortless.\n- **Entertainment and open-air spaces:** Cinema screens and the mall's plaza attract couples, families, and groups for relaxed evenings.\n- **Seasonal events:** Pop-up markets, festive décor, and weekend showcases keep the experience fresh for repeat visitors.\n\nBecause Saket gets especially lively on weekends and festival evenings, returning to a peaceful **hotel in Greater Kailash 1** lets you enjoy the mall's energy without staying in peak-hour congestion.",
+
+      "## What to Look for When Choosing a Hotel Near Saket Mall\n\nNot every **hotel near Saket mall** offers the same comfort. Before booking, weigh the practical details that matter once you check in:\n\n- **Room space and rest quality:** Shopping days involve luggage, bags, and plenty of walking. Spacious rooms with comfortable bedding and reliable climate control help you recharge.\n- **Cleanliness and upkeep:** Consistent housekeeping matters far more than dramatic lobby photos, especially for families and multi-night stays.\n- **Connectivity and essentials:** High-speed Wi-Fi and smart TVs support city navigation, remote work, and relaxed evenings indoors.\n- **Responsive hospitality:** Friendly front-desk and 24/7 concierge support simplify cab arrangements, late dinners, and early check-outs.\n- **Evening surroundings:** A safe, welcoming residential address feels far better to step out into than a noisy commercial strip.\n\n### Comparing Your Stay Options\n\n| Factor | Busy Mall-Zone Commercial Stay | Boutique Stay in Greater Kailash 1 |\n|---|---|---|\n| **Evening atmosphere** | Heavy traffic and commercial bustle | Calm, residential setting |\n| **Room character** | Built for rapid turnover | Restful, thoughtfully designed interiors |\n| **Dining options** | Mostly inside the mall | Mall dining plus walkable M Block Market cafés |\n| **Area reach** | Focused mainly on Saket | Well placed for Saket, Nehru Place, and Kalkaji |\n| **Service style** | Standardised, high-volume | Warm, personalised hospitality |\n\nComparing these factors makes it clear why many guests widen their search for a **boutique hotel near Saket** to include GK1.",
+
+      "## Why Consider a Boutique Hotel in South Delhi?\n\nTravellers looking for a **luxury hotel** in South Delhi often default to big chains, assuming scale equals comfort. In practice, a well-run boutique hotel offers a calmer, more personal experience—particularly for shopping trips, short breaks, and family visits.\n\nWith fewer rooms, boutique teams handle check-ins and requests personally rather than routing them through large departments. You get the essentials that matter—quality bedding, climate control, Wi-Fi, and consistent housekeeping—without paying for sprawling facilities you may never use. To see how comfort and value align, read our guide to choosing an [affordable luxury hotel in South Delhi](/blog/affordable-luxury-hotel-south-delhi).\n\n*Finalising your travel dates? [Book your stay at Amara Hotel](https://hotels.eglobe-solutions.com/amarahoteldelhi/booking/hotels/amara-hotel-new-delhi) directly for confirmed reservations and convenient access to GK1 and Saket.*",
+
+      "## Amara Hotel: A Comfortable Stay in Greater Kailash 1\n\nSituated at C-30, Hansraj Gupta Road in Greater Kailash 1, New Delhi, Amara Hotel is a 3-star boutique property welcoming both leisure and business guests. Visitors heading to Select Citywalk appreciate returning to a quiet, thoughtfully maintained hotel with attentive service.\n\n**Accommodation options at Amara Hotel:**\n\n- **Deluxe Room (32 m²):** Accommodates up to 2 guests with a comfortable bed, complimentary breakfast, and Wi-Fi—well suited for couples, solo travellers, and short shopping breaks.\n- **Super Deluxe Room (42 m²):** Extra living space for up to 2 guests, plus complimentary breakfast and Wi-Fi—ideal when you want more room to unpack and relax.\n\nVerified comforts across the property include luxury bedding, climate control, high-speed Wi-Fi, smart TV systems, dedicated housekeeping, room service, in-house dining support, and 24/7 concierge assistance. Guests combining a trip with a private celebration can also make use of on-site banquet facilities. Browse our [Deluxe and Super Deluxe rooms](/rooms) to compare both options.",
+
+      "## Exploring South Delhi Beyond Select Citywalk\n\nStaying in Greater Kailash 1 makes it easy to turn a Saket shopping trip into a broader South Delhi itinerary without criss-crossing the city:\n\n- **M Block Market, GK1:** Steps from the neighbourhood's core, featuring cafés, bakeries, boutiques, and relaxed dining.\n- **Lotus Temple, Kalkaji:** The iconic Baháʼí House of Worship is a calm stop for architecture and sightseeing. See how a [hotel near Lotus Temple in South Delhi](/blog/hotel-near-lotus-temple-delhi) helps pair sightseeing with shopping.\n- **Nehru Place:** A major business and IT district—handy if you are mixing corporate meetings with evenings in Saket.\n- **C R Park and local markets:** Known for regional cuisine and distinctive neighbourhood character beyond standard mall dining.\n- **Kailash Colony Metro:** A practical option for exploring parts of Delhi without relying solely on road traffic.\n\nTurning your visit into a two-night break? Our guide to [planning a weekend staycation in South Delhi](/blog/weekend-staycation-south-delhi) suggests an easy pace from GK1.",
+
+      "## Planning Your Stay: Things to Consider Before Booking\n\nKeep these practical tips in mind when planning a trip around Select Citywalk:\n\n- **Time your mall visit:** Friday evenings and weekends are the busiest periods at Select Citywalk. Daytime visits usually offer calmer browsing, leaving evenings free for dining in GK1.\n- **Choose the right room size:** Light packers often enjoy the Deluxe Room, while guests planning heavier shopping or longer stays appreciate the extra space in the Super Deluxe Room.\n- **Allow flexible travel time:** Travelling between Greater Kailash 1 and Saket by cab or auto is straightforward on local roads, though adding a small buffer helps during peak evening traffic.\n- **Schedule rest between outings:** Pairing a full shopping day with sightseeing can be tiring; a calm **hotel in South Delhi** makes midday breaks easy.\n- **Share special requests early:** Let the hotel team know ahead of time about family plans, arrival timing, or event needs.\n- **Review the neighbourhood:** If you are still comparing options, read our overview of [hotels in Greater Kailash 1](/blog/hotels-in-greater-kailash-1-new-delhi) for more local context.",
+
+      "## Book Your Stay at Amara Hotel\n\nFor a shopping getaway, a couple's weekend, a family visit, or a business trip with evening plans in Saket, **Amara Hotel** in Greater Kailash 1 brings together calm residential comfort, warm boutique hospitality, and convenient South Delhi access.\n\nEnjoy Deluxe and Super Deluxe rooms, complimentary breakfast, high-speed Wi-Fi, and 24/7 concierge support in a neighbourhood that feels restorative after a full day at Select Citywalk.\n\n**[Book your stay at Amara Hotel](https://hotels.eglobe-solutions.com/amarahoteldelhi/booking/hotels/amara-hotel-new-delhi)** directly for confirmed reservations, or **[contact our team](/contact)** with questions about availability, extended stays, or family bookings.",
+    ],
+    faq: [
+      {
+        question: "Where should I stay if I am looking for a hotel near Select Citywalk Saket?",
+        answer:
+          "Greater Kailash 1 (GK1) is a strong option for travellers looking for a hotel near Select Citywalk Saket. It offers calm, upscale surroundings with convenient road access to Saket, walkable dining at M Block Market, and reach to key South Delhi areas. Amara Hotel in GK1 suits shopping trips, families, couples, and business guests.",
+      },
+      {
+        question: "Is Amara Hotel a good option for a shopping trip to Saket mall?",
+        answer:
+          "Yes. Guests visiting Select Citywalk choose Amara Hotel for spacious Deluxe (32 m²) and Super Deluxe (42 m²) rooms, complimentary breakfast, high-speed Wi-Fi, smart TVs, climate control, and 24/7 concierge support—plus a peaceful neighbourhood to return to after shopping.",
+      },
+      {
+        question: "What room categories are available at Amara Hotel?",
+        answer:
+          "Amara Hotel offers two categories: the Deluxe Room (32 m², up to 2 guests) and the Super Deluxe Room (42 m², up to 2 guests). Both include complimentary breakfast, Wi-Fi, climate control, and attentive housekeeping. View details on the official rooms page.",
+      },
+      {
+        question: "Why stay in GK1 instead of inside a busy commercial mall zone?",
+        answer:
+          "Commercial mall belts carry heavier evening traffic, street noise, and high-turnover properties. A boutique stay in GK1 offers personalised hospitality, quieter nights, walkable local dining at M Block Market, and convenient access across South Delhi.",
+      },
+      {
+        question: "How can I book a room at Amara Hotel near Select Citywalk?",
+        answer:
+          "Reserve directly through Amara Hotel's official online booking link for instant confirmation, or use the contact page for questions about rooms, family stays, or extended visits.",
       },
     ],
   },
